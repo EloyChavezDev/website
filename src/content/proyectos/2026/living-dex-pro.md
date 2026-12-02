@@ -4,4 +4,5 @@ description: "El proyecto consiste en desarrollar una aplicación web para rastr
 image: "/images/Proyectos/livingdexpro.png"
 link: "https://livingdexpro.netlify.app/"
 tags: ["2026"]
+date: "2026-12-02"
 ---

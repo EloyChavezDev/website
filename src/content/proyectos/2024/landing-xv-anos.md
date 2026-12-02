@@ -4,4 +4,5 @@ description: "El proyecto consiste en desarrollar una landing page interactiva y
 image: "/images/XV.png"
 link: "https://nonamoes.github.io/zoe/"
 tags: ["2024"]
+date: 2024-01-01
 ---

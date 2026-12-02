@@ -4,4 +4,5 @@ description: "El proyecto consiste en desarrollar un sistema de gestión documen
 image: "/images/UCADocs.png"
 link: "https://ucadocs.eloychavez.dev/"
 tags: ["2024"]
+date: 2024-01-01
 ---

@@ -4,4 +4,5 @@ description: "Dirijo la comunidad en línea en Facebook con entusiasmo y profesi
 image: "/images/Instituto_Americano_Celaya.jpg"
 link: "https://www.facebook.com/InstitutoAmericanoEnfermeria"
 tags: ["2023", "2024"]
+date: 2023-01-01
 ---

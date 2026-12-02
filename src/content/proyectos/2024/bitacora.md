@@ -4,4 +4,5 @@ description: "¡Sumérgete en mi mundo personal con mi nueva web de bitácora! D
 image: "/images/Proyectos/Bitacora_EloyChavezDev.png"
 link: "https://bitacora.eloychavez.dev/"
 tags: ["2024", "Activo"]
+date: 2024-01-01
 ---

@@ -4,4 +4,5 @@ description: "Creación y gestión de un newsletter, donde aprovecho mi enfoque 
 image: "/images/Newsletter_EloyChavezDev.png"
 link: "https://www.linkedin.com/newsletters/7097609236016242688/"
 tags: ["2023"]
+date: 2023-01-01
 ---

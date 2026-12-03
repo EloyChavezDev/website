@@ -1,10 +1,10 @@
 ---
 enable: true
-title: "Ready to build your next project with Astro?"
+title: "¿Listo para llevar tu proyecto al siguiente nivel?"
 image: "/images/call-to-action.png"
-description: "Experience the future of web development with Astroplate and Astro. Build lightning-fast static sites with ease and flexibility."
+description: "Desarrollo web a medida, integración de IA, soluciones digitales, apps temáticas (Pokémon, gaming) y formación en ciberseguridad. Convirtamos tu idea en una solución real, escalable y con impacto."
 button:
   enable: true
-  label: "Get Started Now"
-  link: "https://github.com/zeon-studio/astroplate"
+  label: "Contactar"
+  link: "/contacto"
 ---

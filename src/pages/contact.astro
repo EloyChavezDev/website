@@ -61,37 +61,10 @@ const { title, description, meta_title, image } = contact.data;
                 placeholder="Cuéntame sobre tu proyecto, qué necesitas, plazos, presupuesto orientativo..."
                 rows="8"></textarea>
             </div>
-            <div class="mb-6">
-              <div class="g-recaptcha" data-sitekey={config.params.recaptcha_site_key}></div>
-            </div>
             <button type="submit" class="btn btn-primary">Enviar mensaje</button>
           </form>
         </div>
       </div>
     </div>
   </section>
-
-  <script>
-    function onSubmit(e) {
-      if (typeof grecaptcha !== 'undefined') {
-        var response = grecaptcha.getResponse();
-        if (response.length === 0) {
-          e.preventDefault();
-          alert('Por favor completa el reCAPTCHA antes de enviar el formulario.');
-          return false;
-        }
-      } else {
-        e.preventDefault();
-        alert('reCAPTCHA aún no ha cargado. Por favor espera e intenta de nuevo.');
-        return false;
-      }
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-      var form = document.getElementById('contact-form');
-      if (form) {
-        form.addEventListener('submit', onSubmit);
-      }
-    });
-  </script>
 </Base>

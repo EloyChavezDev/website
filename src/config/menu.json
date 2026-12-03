@@ -1,11 +1,11 @@
 {
-  "main": [
+"main": [
     {
-      "name": "Home",
+      "name": "Inicio",
       "url": "/"
     },
     {
-      "name": "About",
+      "name": "Sobre mí",
       "url": "/about"
     },
     {
@@ -18,7 +18,7 @@
       "hasChildren": true,
       "children": [
         {
-          "name": "Categorias",
+          "name": "Categorías",
           "url": "/categories"
         },
         {
@@ -36,7 +36,7 @@
       "url": "/contact"
     },
     {
-      "name": "Social",
+      "name": "Redes",
       "url": "/social"
     }
   ],

@@ -1,7 +1,7 @@
 ---
 import config from "@/config/config.json";
 import Base from "@/layouts/Base.astro";
-import PageHeader from "@/partials/PageHeader.astro";
+import PageHeader from "@/layouts/partials/PageHeader.astro";
 import { getEntry } from "astro:content";
 import type { CollectionEntry } from "astro:content";
 
@@ -28,43 +28,43 @@ const { title, description, meta_title, image } = contact.data;
             <input type="hidden" name="form-name" value="contact" />
             <div class="mb-6">
               <label for="name" class="form-label">
-                Full Name <span class="text-red-500">*</span>
+                Nombre completo <span class="text-red-500">*</span>
               </label>
               <input
                 id="name"
                 name="name"
                 class="form-input"
-                placeholder="John Doe"
+                placeholder="Juan Pérez"
                 type="text"
               />
             </div>
             <div class="mb-6">
               <label for="email" class="form-label">
-                Working Mail <span class="text-red-500">*</span>
+                Correo electrónico <span class="text-red-500">*</span>
               </label>
               <input
                 id="email"
                 name="email"
                 class="form-input"
-                placeholder="john.doe@email.com"
+                placeholder="juan.perez@email.com"
                 type="email"
               />
             </div>
             <div class="mb-6">
               <label for="message" class="form-label">
-                Anything else? <span class="text-red-500">*</span>
+                Mensaje <span class="text-red-500">*</span>
               </label>
               <textarea
                 id="message"
                 name="message"
                 class="form-input"
-                placeholder="Message goes here..."
+                placeholder="Cuéntame sobre tu proyecto, qué necesitas, plazos, presupuesto orientativo..."
                 rows="8"></textarea>
             </div>
             <div class="mb-6">
               <div class="g-recaptcha" data-sitekey={config.params.recaptcha_site_key}></div>
             </div>
-            <button type="submit" class="btn btn-primary">Submit</button>
+            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
           </form>
         </div>
       </div>
@@ -77,12 +77,12 @@ const { title, description, meta_title, image } = contact.data;
         var response = grecaptcha.getResponse();
         if (response.length === 0) {
           e.preventDefault();
-          alert('Please complete the reCAPTCHA challenge before submitting the form.');
+          alert('Por favor completa el reCAPTCHA antes de enviar el formulario.');
           return false;
         }
       } else {
         e.preventDefault();
-        alert('reCAPTCHA is not loaded yet. Please wait and try again.');
+        alert('reCAPTCHA aún no ha cargado. Por favor espera e intenta de nuevo.');
         return false;
       }
     }
